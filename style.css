@@ -1,0 +1,274 @@
+  body{
+                margin: 0px;
+                padding: 0px;
+            }
+              .bg {
+                height: 2000px;
+                width: 1250px;
+                background-image: url("Media/bg.png");
+                background-repeat: no-repeat;
+                background-size: cover;
+              }
+              .nav {
+                width: auto;
+                height: 100px;
+                background-color: rgb(19, 19, 68);
+              }
+              .buttons{
+                height: 80px;
+                width: 550px;
+                margin-left: 660px;
+                position: relative;
+                bottom: -10px;
+              }
+              .button1 {
+                height: 80px;
+                width: 200px;
+                background-color: rgb(20, 20, 110);
+                margin-left: 350px;
+                 text-align: center;
+                font-size: 20px;    
+              }
+              .button2 {
+                height: 80px;
+                width: 200px;
+                background-color: rgb(20, 20, 110);
+                margin-left: 100px;
+                margin-top: -80px;
+                 text-align: center;
+                font-size: 40px;
+              }
+               .button3 {
+                height: 80px;
+                width: 200px;
+                background-color: rgb(20, 20, 110);
+                margin-left: -152px;
+                margin-top: -80px;
+                text-align: center;
+                font-size: 40px;
+              }
+              a {
+                text-decoration: none;
+                color: white  ;
+              }
+              
+
+
+              .about{
+                margin: auto;
+                margin-top: 80px;
+                background-color: rgb(7, 116, 200);
+                height: 520px;
+                width: 900px;              
+              }
+              .profile {
+                height: 400px;
+                width: 370px;
+                background-image: url("Media/profile.png");
+                background-repeat: no-repeat;
+                background-size: cover;
+                position: relative; bottom: -30px;
+                margin-left: 10px;
+              }
+              .me {
+                background-color: rgb(20, 20, 110);
+                height: 350px;
+                width: 50%;
+                margin-left: 410px;
+                margin-top: -290px;
+                border-radius: 40px;
+                text-align: center;
+                color: white;
+                font-size: 25px;
+              }
+              .name {
+                height: 70px;
+                width: 405px;
+                position: relative; top: -100px;
+                color: white;
+                font-size: 20px;
+                text-decoration: underline;
+              }
+              .me p {
+                position: relative; top: -45px;
+              }
+
+
+              .skills {
+                margin: auto; 
+                background-color: rgb(20, 20, 110);
+                height: 520px;
+                width: 900px;       
+              }
+              .skills h1 {
+                text-align: center;
+                color: white;
+                margin-top: 0px;
+                position: relative; bottom: -10px;
+              }                           
+              .skillbox { 
+                margin-left: 50px;             
+                height: 200px;
+                width: 800px;
+                display: flex;
+                flex-direction: row;  
+              }
+              .skill1 {    
+                margin-left: 40px;
+                height: 160px;
+                width: 150px;
+                background-image: url("Media/adapt.jfif");
+                background-repeat: no-repeat;
+                background-size: cover;
+              }
+              .skill2 {               
+                margin-left: 40px;
+                background-image: url("Media/communication.jfif");
+                background-repeat: no-repeat;
+                background-size: cover;
+                height: 160px;
+                width: 150px;
+              }
+              .skill3 {                  
+                margin-left: 40px;
+                background-image: url("Media/management.jfif");
+                background-repeat: no-repeat;
+                background-size: cover;
+                height: 160px;
+                width: 150px;
+              } 
+              .skill4 {    
+                margin-left: 40px;
+                background-image: url("Media/problem.jfif");
+                background-repeat: no-repeat;
+                background-size: cover;
+                height: 160px;
+                width: 150px; 
+              }
+              .descbox {
+                margin-left: 50px;
+                height: 200px;
+                width: 800px;
+                display: flex;
+                flex-direction: row;  
+              }
+              .desc1 {
+                margin-left: 40px;
+                background-color: rgb(7, 116, 200);
+                height: 200px;
+                width: 150px; 
+                color: white;
+                text-align: center;
+                border-radius: 40px;
+              }
+              .desc2 {
+                margin-left: 40px;
+                background-color: rgb(7, 116, 200);
+                height: 200px;
+                width: 150px; 
+                color: white;
+                text-align: center;
+                border-radius: 40px;
+              }
+              .desc3 {
+                margin-left: 40px;
+                background-color: rgb(7, 116, 200);
+                height: 200px;
+                width: 150px; 
+                color: white;
+                text-align: center;
+                border-radius: 40px;
+              }
+              .desc4 {
+                margin-left: 40px;
+                background-color: rgb(7, 116, 200);
+                height: 200px;
+                width: 150px; 
+                color: white;
+                text-align: center;
+                border-radius: 40px;  
+              }
+
+
+              .achieve1 {
+                margin-right: 100%; 
+                background-color:  rgb(13, 13, 84);
+                height: 350px;
+                width: 50%;    
+              }
+              .achieve2 {
+                margin-left: 50%;
+                margin-top: -350px; 
+                background-color:  rgb(5, 5, 64);
+                height: 350px;
+                width: 50%;    
+              }
+              .listachieve {
+                margin: auto; 
+                background-color:  rgb(7, 116, 200);
+                height: 235px;
+                width: 70%;     
+                color: white;
+                font-size: 25px;
+              }
+
+
+              .contact {
+                margin-left: 492px; 
+                background-color:  rgb(7, 116, 200);
+                height: 235px;
+                width: 40%;     
+                color: white;
+                font-size: 25px;
+              }
+              .socials {
+                height: 230px;
+                width: 60px;
+                display: flex;
+                margin-top: -145px;
+                flex-direction: column;
+                justify-content: end;
+                gap: 20px;
+              }
+              .social1 {
+                background-image: url("Media/email.png");
+                background-size: cover;
+                background-repeat: no-repeat;
+                height: 60px;
+                width: 60px;
+              }
+               .social2 {
+                background-image: url("Media/github.png");
+                background-size: cover;
+                background-repeat: no-repeat;
+                height: 60px;
+                width: 60px;
+              }
+              .social3 {
+                background-image: url("Media/github.png");
+                background-size: cover;
+                background-repeat: no-repeat;
+                height: 60px;
+                width: 60px;
+              }
+              .links {
+                height: 140px;
+                width: 40%;    
+                margin-left: 65px;
+                position: relative; bottom: -40px; 
+                font-size: 17px;
+              }
+
+
+              .footer {
+                width: 1250px;
+                height: 170px;
+                background-color: rgb(19, 19, 68);
+                margin-top: 320px;
+                margin-left:-175px;
+                color: white;
+                text-align: center;
+                padding-top: 60px;
+              }
+
+    
